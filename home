@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SustainApp</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+        }
+
+        header {
+            background: linear-gradient(90deg, #4CAF50, #2E8B57);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+        }
+
+        .container {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin: 30px auto;
+            width: 70%;
+            max-width: 600px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 200px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 15px;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2E8B57;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SustainApp 🌱</h1>
+        <p>Menos lixo, mais descontos!</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="login.html">Entrar</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Bem-vindo!</h2>
+            <img src="https://images.unsplash.com/photo-1581579181977-51ff5f0db2b1" alt="Reciclagem">
+            <p>Recicle, acumule pontos e troque por descontos em lojas parceiras.</p>
+
+            <a href="cadastro.html" class="btn">Cadastre-se</a>
+            <a href="login.html" class="btn">Entrar</a>
+        </div>
+
+        <div class="card">
+            <h2>Como funciona?</h2>
+            <img src="https://images.unsplash.com/photo-1581091012184-4ff617f21fef" alt="Sustentabilidade">
+            <p>
+                Você deposita seus materiais recicláveis nos pontos de coleta,
+                ganha pontos e recebe descontos exclusivos.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Benefícios</h2>
+            <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe" alt="Descontos">
+            <p>
+                Mais economia, menos impacto ambiental e participação
+                em um futuro mais sustentável.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - SustainApp | Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
